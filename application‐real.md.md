@@ -7,7 +7,7 @@ server:
 spring:
   config:
     activate:
-      on-profile: local
+      on-profile: real
   web:
     resources:
       add-mappings: false
