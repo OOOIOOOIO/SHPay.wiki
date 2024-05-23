@@ -32,3 +32,12 @@
 - **Redis : Spring session**
 ![image](https://github.com/OOOIOOOIO/SHPay/assets/74396651/08948918-3707-4161-b8e4-fd5c878dfa40)
 
+- **Custom Chatbot 시연**
+- 개인정보인 경우
+![image](https://github.com/OOOIOOOIO/SHPay/assets/74396651/d209ad29-08b5-4b2f-abaf-8bbe05a238fe)
+
+- 금융상식인 경우
+![image](https://github.com/OOOIOOOIO/SHPay/assets/74396651/66301dca-b56f-4b6e-b309-adbbb168753d)
+
+
+
