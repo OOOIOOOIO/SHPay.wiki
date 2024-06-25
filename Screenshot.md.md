@@ -17,8 +17,13 @@
 ![image](https://github.com/OOOIOOOIO/SHPay/assets/74396651/acb35dc6-301a-466d-8a92-c7f3ace3846f)
 
 <hr>
+
 - **사용자 계좌 리스트 조회**
+
 ![image](https://github.com/OOOIOOOIO/SHPay/assets/74396651/9c69917c-8621-4e6e-aaee-667854460890)
+
+![image](https://github.com/OOOIOOOIO/SHPay/assets/74396651/ba4ac28b-c5a3-4181-8265-c6cd1ca9624c)
+
 
 <hr>
 
@@ -54,8 +59,6 @@
 
 - **Custom Chatbot 시연**
 - 개인정보인 경우
-![image](https://github.com/OOOIOOOIO/SHPay/assets/74396651/d209ad29-08b5-4b2f-abaf-8bbe05a238fe)
-
 <hr>
 
 - 금융상식인 경우
