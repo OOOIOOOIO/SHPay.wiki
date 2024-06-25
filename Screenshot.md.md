@@ -59,6 +59,12 @@
 
 - **Custom Chatbot 시연**
 - 개인정보인 경우
+<img width="917" alt="image" src="https://github.com/OOOIOOOIO/SHPay/assets/74396651/4e215114-f1a1-4532-83c8-eea9eae1f86b">
+
+<img width="921" alt="image" src="https://github.com/OOOIOOOIO/SHPay/assets/74396651/a77e7fdc-6c76-42e7-b3bc-baf55c2dc291">
+
+
+
 <hr>
 
 - 금융상식인 경우
