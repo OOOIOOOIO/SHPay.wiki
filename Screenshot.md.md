@@ -7,12 +7,16 @@
 ![image](https://github.com/OOOIOOOIO/SHPay/assets/74396651/08bc527e-0bed-45f5-9ea3-dfd90e9502d7)
 
 <hr>
+
 - **사용자 토큰 갱신**
 ![image](https://github.com/OOOIOOOIO/SHPay/assets/74396651/d043492d-731c-48dd-b3fc-dd9e6cc3ff7a)
+
+<hr>
 
 - **사용자 정보 조회**
 ![image](https://github.com/OOOIOOOIO/SHPay/assets/74396651/acb35dc6-301a-466d-8a92-c7f3ace3846f)
 
+<hr>
 - **사용자 계좌 리스트 조회**
 ![image](https://github.com/OOOIOOOIO/SHPay/assets/74396651/9c69917c-8621-4e6e-aaee-667854460890)
 
