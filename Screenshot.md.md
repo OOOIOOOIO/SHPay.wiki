@@ -1,9 +1,12 @@
 - **사용자 AuthCode 발급 & 사용자 토큰 발급(3-legged)**
 ![image](https://github.com/OOOIOOOIO/SHPay/assets/74396651/a791cfbb-30a2-434d-a216-d166264ae5eb)
 
+<hr>
+
 - **사용자 토큰 발급(2-legged)**
 ![image](https://github.com/OOOIOOOIO/SHPay/assets/74396651/08bc527e-0bed-45f5-9ea3-dfd90e9502d7)
 
+<hr>
 - **사용자 토큰 갱신**
 ![image](https://github.com/OOOIOOOIO/SHPay/assets/74396651/d043492d-731c-48dd-b3fc-dd9e6cc3ff7a)
 
