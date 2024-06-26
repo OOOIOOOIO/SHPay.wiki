@@ -7,7 +7,8 @@
 
 ## Flow
 
-![image](https://github.com/OOOIOOOIO/SHPay/assets/74396651/ca23abd5-6e08-4a03-9773-f441d0f3e2cc)
+![image](https://github.com/OOOIOOOIO/SHPay/assets/74396651/a372da53-0777-426a-afe1-378d3c7cd0ef)
+
 
 
 <hr>
