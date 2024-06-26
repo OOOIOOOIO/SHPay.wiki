@@ -64,11 +64,11 @@
 <img width="921" alt="image" src="https://github.com/OOOIOOOIO/SHPay/assets/74396651/a77e7fdc-6c76-42e7-b3bc-baf55c2dc291">
 
 
-
 <hr>
 
 - 금융상식인 경우
 ![image](https://github.com/OOOIOOOIO/SHPay/assets/74396651/66301dca-b56f-4b6e-b309-adbbb168753d)
 
+![image](https://github.com/OOOIOOOIO/SHPay/assets/74396651/785ac349-b9c9-471a-a870-43e72dd34e8d)
 
 
